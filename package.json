@@ -1,0 +1,22 @@
+{
+  "name": "uniassist-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^4.13.14",
+    "cors": "^2.8.6",
+    "dotenv": "^16.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "ioredis": "^5.10.0",
+    "mongo-sanitize": "^1.1.0",
+    "mongoose": "^9.2.3",
+    "pdf-parse": "^2.4.5"
+  }
+}
